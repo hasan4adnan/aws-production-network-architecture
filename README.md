@@ -6,7 +6,7 @@ This project demonstrates a **highly available, secure, and scalable AWS network
 
 ## 📐 Architecture Overview
 
-![Architecture Diagram](./architecture.png)
+<img width="1706" height="881" alt="Ekran Resmi 2025-08-20 16 28 21" src="https://github.com/user-attachments/assets/7aef4f4c-1d68-4056-bbdb-a9632529ed0b" />
 
 ### Key Components
 
